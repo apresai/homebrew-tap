@@ -1,6 +1,6 @@
 cask "secondbrain" do
-  version "0.24.2"
-  sha256 "dc0b4f20e4a167cdd2599329ec6fe64fad20cb7388018bd630578024be0b65ca"
+  version "0.25.0"
+  sha256 "806f44805353de1d1fb51398e03a1b876f8888c30e907e7f4c6155b63d1ea476"
 
   url "https://github.com/apresai/2ndbrain/releases/download/v#{version}/SecondBrain-#{version}-arm64.dmg"
   name "SecondBrain"
